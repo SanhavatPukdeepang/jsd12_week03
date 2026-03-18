@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <form action="order" method="POST">
+      <h2>สั่งก๋วยเตี๋ยว</h2>
+      <h2>1. เลือกเส้น:</h2>
+
+      <div style="display: flex; text-align: center;" >
+      <div style="margin-right: 100px;">
+        <img src="/image-form/sen-lek.png" alt="" width="150px""> <br>
+      <input type="radio" id="sen-lek" name="noodle_type" value="เส้นเล็ก"
+      />
+      <label for="sen-lek">เส้นเล็ก</label><br />
+      </div>
+      
+      <div style="margin-right: 100px;" >
+        <img src="/image-form/sen-lek.png" alt="" width="150px""> <br>
+        <input type="radio" id="sen-mi" name="noodle_type" value="เส้นหมี่" />
+      <label for="sen-mi">เส้นหมี่</label><br />
+      </div>
+      
+
+      <div style="margin-right: 100px;">
+        <img src="/image-form/sen-lek.png" alt="" width="150px""> <br>
+         <input type="radio" id="ba-mi" name="noodle_type" value="บะหมี่" />
+      <label for="ba-mi">บะหมี่</label>
+      </div>
+     </div>
+
+      <hr />
+
+      <h2>2. เลือกขนาด (Size):</h2>
+      <select name="size" id="size" style="padding: 10px; font-size: 15px;">
+        <option value="small">ธรรมดา (Small)</option>
+        <option value="medium">พิเศษ (Medium)</option>
+        <option value="big">จัมโบ้ (Big)</option>
+      </select>
+
+      <hr />
+
+      <h2>3. เครื่องปรุงเพิ่มเติม:</h2>
+      <div>
+        
+      </div>
+    <input type="checkbox" id="no-veggie" name="extra" value="ไม่ใส่ผัก" />
+    <label for="no-veggie">ไม่ใส่ผัก</label><br />
+     
+
+    <input type="checkbox" id="extra-meat" name="extra" value="เพิ่มลูกชิ้น" />
+    <label for="extra-meat">เพิ่มลูกชิ้น</label><br />
+
+    <input type="checkbox" id="spicy" name="extra" value="เผ็ดมาก" />
+    <label for="spicy">เผ็ดมาก</label>
+
+      <hr />
+
+      <h2>4. หมายเหตุถึงพ่อค้า:</h2>
+      <textarea
+        name="note"
+        rows="3"
+        cols="30"
+        placeholder="เช่น ไม่ใส่กระเทียมเจียว..."
+      ></textarea>
+
+      <br /><br />
+      <button type="submit">ยืนยันการสั่งซื้อ </button>
+      <button type="reset">ล้างข้อมูล</button>
+    </form>
+  </body>
+</html>
